@@ -17,7 +17,7 @@ export default function Navbar() {
   href="/"
   className="font-heading uppercase text-[26px] tracking-[0.02em] whitespace-nowrap flex items-center gap-[8px] text-brand-light"
 >
-  KIKS <span className="text-kiks-teal font-normal">WAVE</span>
+  KIKS <span className="text-kiks-orange font-normal">WAVE</span>
 </Link>
 
         <div className="hidden lg:flex items-center gap-[clamp(10px,1.5vw,24px)]">

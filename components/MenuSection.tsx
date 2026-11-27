@@ -4,9 +4,11 @@ import { topSellers } from "@/data/menu";
 export default function MenuSection() {
   return (
     <section id="menu" className="py-24 px-6 max-w-7xl mx-auto">
-      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+      {/* NEW SCRIPT FONT, ORANGE */}
+      <p className="font-script text-kiks-orange text-3xl mb-3 transform -rotate-2">
         Top Sellers
       </p>
+      
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
         Fresh off the <span className="text-brand-orange">grill.</span>
       </h2>

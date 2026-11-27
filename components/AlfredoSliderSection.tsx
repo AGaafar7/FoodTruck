@@ -5,13 +5,13 @@ export default function AlfredoSliderSection() {
   return (
     <section className="py-24 px-6 max-w-7xl mx-auto">
       <div className="grid md:grid-cols-2 gap-12 items-center">
-        {/* Left — copy */}
         <div>
-          <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+          {/* NEW SCRIPT FONT, ORANGE */}
+          <p className="font-script text-kiks-orange text-3xl mb-3 transform -rotate-2">
             Made Fresh
           </p>
           <h2 className="font-heading uppercase text-[clamp(40px,6vw,88px)] leading-[0.98] mb-6">
-            From grill to <span className="font-script text-kiks-teal text-[clamp(40px,6vw,88px)] normal-case transform inline-block -rotate-2">bowl.</span>
+            From grill to <span className="font-script text-kiks-orange text-[clamp(40px,6vw,88px)] normal-case transform inline-block -rotate-2">bowl.</span>
           </h2>
           <p
             className="text-[15px] leading-[1.8] mb-6"
@@ -28,7 +28,6 @@ export default function AlfredoSliderSection() {
           </p>
         </div>
 
-        {/* Right — the slider */}
         <div className="relative">
           <AlfredoSlider
             cookingImage={heroImages.cooking}

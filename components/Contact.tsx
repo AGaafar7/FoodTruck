@@ -3,13 +3,13 @@ import { MapPin, Clock, Phone, Mail } from "lucide-react";
 export default function Contact() {
   return (
     <section id="contact" className="py-24 px-6 max-w-7xl mx-auto">
-      {/* CHANGED TO SCRIPT FONT */}
-      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+      {/* NEW SCRIPT FONT, ORANGE */}
+      <p className="font-script text-kiks-orange text-3xl mb-3 transform -rotate-2">
         Find Us
       </p>
       
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
-        Come get <span className="font-script text-kiks-teal text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">fed.</span>
+        Come get <span className="font-script text-kiks-orange text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">fed.</span>
       </h2>
 
       <div className="grid md:grid-cols-4 gap-5">
@@ -69,7 +69,6 @@ export default function Contact() {
         </a>
       </div>
 
-      {/* Footer */}
       <div className="mt-24 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
         <div className="font-heading uppercase text-2xl tracking-tight">
           KIKS<span className="text-brand-orange">.</span>

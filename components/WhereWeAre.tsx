@@ -6,16 +6,15 @@ export default function WhereWeAre() {
 
   return (
     <section id="schedule" className="py-24 px-6 max-w-7xl mx-auto">
-      {/* CHANGED TO SCRIPT FONT */}
-      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+      {/* NEW SCRIPT FONT, ORANGE */}
+      <p className="font-script text-kiks-orange text-3xl mb-3 transform -rotate-2">
         Where We Are
       </p>
       
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
-        Find the <span className="font-script text-kiks-teal text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">truck.</span>
+        Find the <span className="font-script text-kiks-orange text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">truck.</span>
       </h2>
 
-      {/* TODAY — big card */}
       <div className="grid md:grid-cols-2 gap-6 mb-12">
         <div className="bg-brand-orange rounded-2xl p-8 md:p-10 relative overflow-hidden">
           <div className="absolute top-4 right-4 flex items-center gap-2 bg-black/20 backdrop-blur px-3 py-1.5 rounded-full">
@@ -50,7 +49,6 @@ export default function WhereWeAre() {
           </a>
         </div>
 
-        {/* Map placeholder */}
         <div className="bg-brand-card border-2 border-white/10 rounded-2xl overflow-hidden min-h-[300px] md:min-h-full relative">
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center px-6">
             <MapPin size={40} className="text-brand-orange" strokeWidth={1.5} />
@@ -73,7 +71,6 @@ export default function WhereWeAre() {
         </div>
       </div>
 
-      {/* Rest of the week */}
       <div className="bg-brand-card border-2 border-white/10 rounded-2xl overflow-hidden">
         {restOfWeek.map((row, i) => (
           <div

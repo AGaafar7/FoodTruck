@@ -24,11 +24,12 @@ const REVIEWS = [
 export default function Reviews() {
   return (
     <section id="reviews" className="py-24 px-6 max-w-7xl mx-auto">
-      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+      {/* NEW SCRIPT FONT, ORANGE */}
+      <p className="font-script text-kiks-orange text-3xl mb-3 transform -rotate-2">
         What They Say
       </p>
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
-        Loved by the <span className="font-script text-kiks-teal text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">streets.</span>
+        Loved by the <span className="font-script text-kiks-orange text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">streets.</span>
       </h2>
 
       <div className="grid md:grid-cols-2 gap-5">
@@ -46,8 +47,8 @@ export default function Reviews() {
             >
               "{r.text}"
             </p>
-            {/* ADDED SCRIPT FONT HERE */}
-            <div className="font-script text-2xl text-kiks-teal">
+            {/* NEW SCRIPT FONT, ORANGE */}
+            <div className="font-script text-2xl text-kiks-orange">
               — {r.name}
             </div>
           </div>

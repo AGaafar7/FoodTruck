@@ -7,7 +7,6 @@ export default function Hero() {
       id="home"
       className="relative min-h-screen flex items-center overflow-hidden"
     >
-      {/* Full-bleed background video */}
       <video
         autoPlay
         loop
@@ -19,7 +18,6 @@ export default function Hero() {
         <source src={heroImages.video!} type="video/mp4" />
       </video>
 
-      {/* Dark gradient overlay so text stays readable */}
       <div
         className="absolute inset-0 z-[1] pointer-events-none"
         style={{
@@ -28,10 +26,8 @@ export default function Hero() {
         }}
       />
 
-      {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-12 pt-32 pb-20">
         <div className="max-w-3xl">
-          {/* Today's Special badge */}
           <div className="flex flex-wrap items-center gap-3 mb-6">
             <span className="inline-flex items-center gap-2 bg-kiks-orange text-white px-3 py-1.5 rounded-full text-[11px] font-ui font-bold tracking-[0.18em] uppercase">
               <span className="w-1.5 h-1.5 bg-white rounded-full animate-pulse" />
@@ -39,15 +35,15 @@ export default function Hero() {
             </span>
           </div>
 
-         {/* Fixed Heading Fonts */}
           <h1 className="font-heading uppercase text-[clamp(64px,10vw,160px)] leading-[0.85] tracking-[0.02em] mb-2 text-white drop-shadow-2xl">
             Kiks
           </h1>
              <h1 className="font-heading uppercase text-[clamp(64px,10vw,160px)] leading-[0.85] tracking-[0.02em] text-kiks-orange mb-6 drop-shadow-2xl">
             Wave<span className="text-white">.</span>
           </h1>
-   {/* Added the new Script Font here for a stylish vibe */}
-          <p className="font-script text-4xl md:text-5xl text-kiks-teal mb-4 transform -rotate-2 drop-shadow-lg">
+          
+          {/* NEW SCRIPT FONT, ORANGE */}
+          <p className="font-script text-4xl md:text-5xl text-kiks-orange mb-4 transform -rotate-2 drop-shadow-lg">
             Fresh. Savory. Sweet.
           </p>
 
@@ -57,7 +53,6 @@ export default function Hero() {
             Experience the ultimate street food lineup — from loaded shawarma 
             bowls to decadent churros.
           </p>
-
 
           <div className="flex flex-wrap gap-4">
             <Link
@@ -74,7 +69,6 @@ export default function Hero() {
             </Link>
           </div>
 
-          {/* Stats */}
           <div className="mt-12 pt-8 border-t border-white/15 flex gap-8">
             <div>
               <div className="font-heading text-2xl text-kiks-orange">4.9★</div>
@@ -98,7 +92,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Scroll hint */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-brand-gray">
         <span className="font-ui text-[10px] uppercase tracking-[0.22em]">
           Scroll

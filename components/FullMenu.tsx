@@ -45,7 +45,7 @@ export default function FullMenu() {
                   : "border-white/15 text-brand-gray hover:border-brand-orange hover:text-brand-orange"
               }`}
             >
-              <span>{c.emoji}</span> {c.name} · {count}
+         {c.name} · {count}
             </button>
           );
         })}

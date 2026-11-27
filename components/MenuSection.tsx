@@ -8,7 +8,7 @@ export default function MenuSection() {
         02 — Top Sellers
       </p>
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
-        Fresh off the <span className="text-brand-orange">truck.</span>
+        Fresh off the <span className="text-brand-orange">grill.</span>
       </h2>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">

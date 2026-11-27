@@ -29,19 +29,19 @@ export const categories = [
 
 // ⚠️ SAVE YOUR UPLOADED IMAGES TO /public/images/ WITH THESE NAMES
 const IMG = {
-  shawarmaWrap: "/images/chicken-shawarma-wrap.jpg", // Use image #9 or #4
-  shawarmaBowl: "/images/chicken-shawarma-bowl.jpg", // Use image #7 or #8
-  chickenSalad: "/images/chicken-salad.jpg",         // Use image #4 (top left)
-  loadedFries: "/images/loaded-fries.jpg",           // Use image #5
-  regularFries: "/images/regular-fries.jpg",         // Use image #6
-  miniChurros: "/images/mini-churros.jpg",           // Use image #3 (left)
-  loadedChurros: "/images/loaded-churros.jpg",       // Use image #8 (the churro box)
-  softDrinks: "/images/soft-drinks.jpg",             // Use image #3 (right)
+  shawarmaWrap: "/images/chicken-shawarma-wrap.jpeg", // Use image #9 or #4
+  shawarmaBowl: "/images/chicken-shawarma-bowl.jpeg", // Use image #7 or #8
+  chickenSalad: "/images/chicken-salad.jpeg",         // Use image #4 (top left)
+  loadedFries: "/images/loaded-fries.jpeg",           // Use image #5
+  regularFries: "/images/regular-fries.jpeg",         // Use image #6
+  miniChurros: "/images/mini-churros.jpeg",           // Use image #3 (left)
+  loadedChurros: "/images/loaded-churros.jpeg",       // Use image #8 (the churro box)
+  softDrinks: "/images/soft-drinks.jpeg",             // Use image #3 (right)
 };
 
 export const heroImages = {
-  cooking: "/images/chicken-shawarma-wrap.jpg", // Slider "before" image
-  plated: "/images/chicken-shawarma-bowl.jpg",  // Slider "after" image
+  cooking: "/images/chicken-shawarma-wrap.jpeg", // Slider "before" image
+  plated: "/images/chicken-shawarma-bowl.jpeg",  // Slider "after" image
   video: "/videos/kiks-wave-hero.mp4",          // ⚠️ DROP YOUR VIDEO HERE
 };
 

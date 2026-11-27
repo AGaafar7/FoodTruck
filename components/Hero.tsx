@@ -24,7 +24,7 @@ export default function Hero() {
         className="absolute inset-0 z-[1] pointer-events-none"
         style={{
           background:
-            "linear-gradient(180deg, rgba(11,11,13,0.65) 0%, rgba(11,11,13,0.35) 35%, rgba(11,11,13,0.7) 70%, rgba(11,11,13,0.98) 100%)",
+            "linear-gradient(to right, rgba(11,11,13,0.95) 0%, rgba(11,11,13,0.7) 40%, rgba(11,11,13,0.2) 100%), linear-gradient(to top, rgba(11,11,13,1) 0%, transparent 30%)",
         }}
       />
 
@@ -39,20 +39,25 @@ export default function Hero() {
             </span>
           </div>
 
-          <h1 className="font-heading uppercase text-[clamp(52px,9vw,140px)] leading-[0.9] tracking-[0.01em] mb-2">
+         {/* Fixed Heading Fonts */}
+          <h1 className="font-heading uppercase text-[clamp(64px,10vw,160px)] leading-[0.85] tracking-[0.02em] mb-2 text-white drop-shadow-2xl">
             Kiks
           </h1>
-          <h1 className="font-heading uppercase text-[clamp(52px,9vw,140px)] leading-[0.9] tracking-[0.01em] text-kiks-orange mb-6">
-            Wave.
+             <h1 className="font-heading uppercase text-[clamp(64px,10vw,160px)] leading-[0.85] tracking-[0.02em] text-kiks-orange mb-6 drop-shadow-2xl">
+            Wave<span className="text-white">.</span>
           </h1>
+   {/* Added the new Script Font here for a stylish vibe */}
+          <p className="font-script text-4xl md:text-5xl text-kiks-teal mb-4 transform -rotate-2 drop-shadow-lg">
+            Fresh. Savory. Sweet.
+          </p>
 
           <p
-            className="max-w-[46ch] leading-[1.7] text-[clamp(15px,1.35vw,19px)] mb-8"
-            style={{ color: "rgba(247,243,234,0.85)" }}
+            className="max-w-[46ch] leading-[1.7] text-[clamp(15px,1.35vw,19px)] mb-8 font-medium text-white/90 drop-shadow-md"
           >
-            Fresh. Savory. Sweet. Experience the ultimate street food lineup — 
-            from loaded shawarma bowls to decadent churros.
+            Experience the ultimate street food lineup — from loaded shawarma 
+            bowls to decadent churros.
           </p>
+
 
           <div className="flex flex-wrap gap-4">
             <Link
@@ -73,19 +78,19 @@ export default function Hero() {
           <div className="mt-12 pt-8 border-t border-white/15 flex gap-8">
             <div>
               <div className="font-heading text-2xl text-kiks-orange">4.9★</div>
-              <p className="font-ui text-[11px] uppercase tracking-[0.18em] text-brand-gray mt-1">
+              <p className="font-ui text-[11px] uppercase tracking-[0.18em] text-white/70 mt-1">
                 Rating
               </p>
             </div>
             <div>
               <div className="font-heading text-2xl text-kiks-orange">15min</div>
-              <p className="font-ui text-[11px] uppercase tracking-[0.18em] text-brand-gray mt-1">
+              <p className="font-ui text-[11px] uppercase tracking-[0.18em] text-white/70 mt-1">
                 Delivery
               </p>
             </div>
             <div>
               <div className="font-heading text-2xl text-kiks-orange">$11.99</div>
-              <p className="font-ui text-[11px] uppercase tracking-[0.18em] text-brand-gray mt-1">
+              <p className="font-ui text-[11px] uppercase tracking-[0.18em] text-white/70 mt-1">
                 Signature
               </p>
             </div>

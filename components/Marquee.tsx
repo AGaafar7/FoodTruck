@@ -1,13 +1,12 @@
 const ITEMS = [
-  "Chicken Alfredo",
-  "Shrimp Alfredo",
-  "Philly Steak",
-  "Gyros",
+  "Chicken Shawarma Wrap",
+  "Chicken Shawarma Bowl",
   "Loaded Fries",
-  "Tacos",
-  "Falafel",
-  "Lemonade",
-  "Made Fresh",
+  "Mini Churros",
+  "Loaded Churros",
+  "Kiks Special Chicken Salad",
+  "Soft Drinks",
+  "Fresh. Savory. Sweet.",
 ];
 
 export default function Marquee() {

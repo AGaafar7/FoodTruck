@@ -7,11 +7,11 @@ export default function AlfredoSliderSection() {
       <div className="grid md:grid-cols-2 gap-12 items-center">
         {/* Left — copy */}
         <div>
-          <p className="font-ui text-kiks-orange text-[12px] font-bold tracking-[0.28em] uppercase mb-3">
+          <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
             Made Fresh
           </p>
           <h2 className="font-heading uppercase text-[clamp(40px,6vw,88px)] leading-[0.98] mb-6">
-            From grill to <span className="text-kiks-orange">bowl.</span>
+            From grill to <span className="font-script text-kiks-teal text-[clamp(40px,6vw,88px)] normal-case transform inline-block -rotate-2">bowl.</span>
           </h2>
           <p
             className="text-[15px] leading-[1.8] mb-6"
@@ -33,7 +33,7 @@ export default function AlfredoSliderSection() {
           <AlfredoSlider
             cookingImage={heroImages.cooking}
             platedImage={heroImages.plated}
-            videoSrc={null} // Removing the video here to focus on the images
+            videoSrc={null}
             labelLeft="🌯 In the wrap"
             labelRight="🥣 In the bowl"
           />

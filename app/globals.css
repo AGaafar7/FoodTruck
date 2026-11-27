@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Nemocon';
+  src: url('/fonts/Nemocon-Script.ttf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 @theme {
   /* ── Kiks brand palette ── */
   --color-kiks-orange: #FF5A1F;
@@ -8,6 +17,8 @@
   --color-kiks-pink: #FFB8A8;
   --color-kiks-charcoal: #1A1A1A;
   --color-kiks-soft: #F4E4D4;
+
+  --color-kiks-teal: #00D2FF; 
 
   /* ── Legacy brand tokens (mapped to Kiks colors) ── */
   --color-brand-orange: #FF5A1F;
@@ -22,7 +33,8 @@
   --font-heading: var(--font-anton);
   --font-sans: var(--font-inter);
   --font-display: var(--font-anton);
-
+  --font-script: 'Nemocon', cursive;
+  
   /* ── Animations ── */
   --animate-marquee: marquee 40s linear infinite;
   --animate-spin-slow: spin 20s linear infinite;

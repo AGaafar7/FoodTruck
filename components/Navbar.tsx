@@ -14,11 +14,11 @@ export default function Navbar() {
     <nav className="sticky top-[36px] left-0 right-0 z-50 border-b border-white/5 backdrop-blur-md bg-black/30">
       <div className="flex items-center justify-between gap-4 px-[clamp(20px,4vw,48px)] py-[18px]">
         <Link
-          href="/"
-          className="font-heading uppercase text-[26px] tracking-[0.02em] whitespace-nowrap flex items-center gap-[8px] text-brand-light"
-        >
-          KIKS<b className="text-brand-orange font-normal">.</b>
-        </Link>
+  href="/"
+  className="font-heading uppercase text-[26px] tracking-[0.02em] whitespace-nowrap flex items-center gap-[8px] text-brand-light"
+>
+  KIKS <span className="text-kiks-teal font-normal">WAVE</span>
+</Link>
 
         <div className="hidden lg:flex items-center gap-[clamp(10px,1.5vw,24px)]">
           {LINKS.map(([label, id]) => (

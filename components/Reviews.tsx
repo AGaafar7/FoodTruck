@@ -1,22 +1,22 @@
 const REVIEWS = [
   {
     name: "Sarah M.",
-    text: "The Chicken Alfredo is unreal. I drive 20 minutes every Friday just for it. Creamy, hot, and always fresh.",
+    text: "The Chicken Shawarma Bowl is unreal. I drive 20 minutes every Friday just for it. The garlic sauce is perfect.",
     rating: 5,
   },
   {
     name: "Marcus T.",
-    text: "Best Philly cheesesteak in the city, hands down. The bread, the meat, the cheese — everything hits.",
+    text: "Best loaded fries in the city, hands down. The chicken, the sauce, the seasoning — everything hits.",
     rating: 5,
   },
   {
     name: "Jasmine K.",
-    text: "Ordered catering for our office. Everyone raved about the loaded fries. Booking again for next month.",
+    text: "Ordered catering for our office. Everyone raved about the Loaded Churros. Booking again for next month.",
     rating: 5,
   },
   {
     name: "Devon R.",
-    text: "The Gyros + mango lemonade combo is my whole personality now. Truck is always clean, staff is friendly.",
+    text: "The Shawarma Wrap + a soft drink combo is my whole personality now. Truck is always clean, staff is friendly.",
     rating: 5,
   },
 ];
@@ -24,11 +24,11 @@ const REVIEWS = [
 export default function Reviews() {
   return (
     <section id="reviews" className="py-24 px-6 max-w-7xl mx-auto">
-      <p className="font-ui text-brand-orange text-[12px] font-bold tracking-[0.28em] uppercase mb-3">
-        07 — What They Say
+      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+        What They Say
       </p>
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
-        Loved by the <span className="text-brand-orange">streets.</span>
+        Loved by the <span className="font-script text-kiks-teal text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">streets.</span>
       </h2>
 
       <div className="grid md:grid-cols-2 gap-5">
@@ -46,7 +46,8 @@ export default function Reviews() {
             >
               "{r.text}"
             </p>
-            <div className="font-ui font-bold text-[12px] tracking-[0.14em] uppercase text-brand-gray">
+            {/* ADDED SCRIPT FONT HERE */}
+            <div className="font-script text-2xl text-kiks-teal">
               — {r.name}
             </div>
           </div>

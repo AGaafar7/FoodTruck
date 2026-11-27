@@ -14,11 +14,13 @@ export default function FullMenu() {
 
   return (
     <section id="full-menu" className="py-24 px-6 max-w-7xl mx-auto">
-      <p className="font-ui text-brand-orange text-[12px] font-bold tracking-[0.28em] uppercase mb-3">
-        03 — The Menu
+      {/* ADDED SCRIPT FONT HERE */}
+      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+        The Menu
       </p>
+      
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-8">
-        Everything we <span className="text-brand-orange">make.</span>
+        Everything we <span className="font-script text-kiks-teal text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">make.</span>
       </h2>
 
       {/* Category filters */}
@@ -45,7 +47,7 @@ export default function FullMenu() {
                   : "border-white/15 text-brand-gray hover:border-brand-orange hover:text-brand-orange"
               }`}
             >
-         {c.name} · {count}
+               {c.name} · {count}
             </button>
           );
         })}

@@ -3,11 +3,13 @@ import { MapPin, Clock, Phone, Mail } from "lucide-react";
 export default function Contact() {
   return (
     <section id="contact" className="py-24 px-6 max-w-7xl mx-auto">
-      <p className="font-ui text-brand-orange text-[12px] font-bold tracking-[0.28em] uppercase mb-3">
-        08 — Find Us
+      {/* CHANGED TO SCRIPT FONT */}
+      <p className="font-script text-kiks-teal text-3xl mb-3 transform -rotate-2">
+        Find Us
       </p>
+      
       <h2 className="font-heading uppercase text-[clamp(40px,7vw,108px)] leading-[0.98] mb-12">
-        Come get <span className="text-brand-orange">fed.</span>
+        Come get <span className="font-script text-kiks-teal text-[clamp(40px,7vw,108px)] normal-case transform inline-block -rotate-2">fed.</span>
       </h2>
 
       <div className="grid md:grid-cols-4 gap-5">

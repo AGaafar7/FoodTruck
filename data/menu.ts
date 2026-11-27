@@ -19,12 +19,12 @@ export type MenuItem = {
 };
 
 export const categories = [
-  { id: "wraps", name: "Wraps", emoji: "🌯" },
-  { id: "bowls", name: "Bowls", emoji: "🥣" },
-  { id: "salads", name: "Salads", emoji: "🥗" },
-  { id: "fries", name: "Fries", emoji: "🍟" },
-  { id: "sweets", name: "Sweets", emoji: "🍫" },
-  { id: "drinks", name: "Drinks", emoji: "🥤" },
+  { id: "wraps", name: "Wraps"},
+  { id: "bowls", name: "Bowls"},
+  { id: "salads", name: "Salads"},
+  { id: "fries", name: "Fries"},
+  { id: "sweets", name: "Sweets"},
+  { id: "drinks", name: "Drinks"},
 ] as const;
 
 // ⚠️ SAVE YOUR UPLOADED IMAGES TO /public/images/ WITH THESE NAMES
